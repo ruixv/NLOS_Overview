@@ -1,0 +1,3 @@
+# Flash LiDAR source reconciliation — 2026-11-30
+
+Reuse previously verified audit-branch source blobs; master and merge base have identical blobs for all four paths. README, paper explorer source, active survey chapter and bibliography are integrated together. Citation key: qiuSimulationDrivenOcclusionNLOS2026. Independent metadata refresh was attempted but arXiv and DOI endpoints were inaccessible; existing preprint designation is retained. PDF is deliberately excluded pending a successful build. ToF ReSTIR (10.1145/3811299) remains pending metadata verification. Regenerate website outputs if required by the existing pipeline and run latexmk with the project bibliography toolchain before publishing a refreshed PDF.
