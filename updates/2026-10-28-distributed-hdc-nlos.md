@@ -29,6 +29,7 @@ The following search hits were excluded as out of scope: RIS-assisted downlink p
 
 
 
+
 ## Build verification
 
-Result: successful clean LaTeX/BibTeX rebuild. bare_jrnl.pdf was regenerated; undefined citations/references and missing/repeated BibTeX records were not detected. The new citation key and HDC/passive-perception text were verified in the output. PDF pages: 72; size: 2,383,677 bytes. Workflow run: https://github.com/ruixv/NLOS_Overview/actions/runs/40766638214.
+Result: successful clean LaTeX/BibTeX rebuild. bare_jrnl.pdf was regenerated; undefined citations/references and missing/repeated BibTeX records were not detected. The new citation key and HDC/passive-perception text were verified in the output. PDF pages: 72; size: 2,384,538 bytes. Workflow run: https://github.com/ruixv/NLOS_Overview/actions/runs/46435322088.
